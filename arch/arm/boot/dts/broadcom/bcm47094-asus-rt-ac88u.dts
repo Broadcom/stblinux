@@ -100,8 +100,6 @@
 };
 
 &gmac2 {
-	status = "okay";
-
 	nvmem-cells = <&et1macaddr 1>;
 	nvmem-cell-names = "mac-address";
 };

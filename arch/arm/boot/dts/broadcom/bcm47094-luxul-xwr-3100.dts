@@ -105,10 +105,13 @@
 	vcc-gpio = <&chipcommon 18 GPIO_ACTIVE_HIGH>;
 };
 
-&gmac2 {
-	status = "okay";
-
+&gmac0 {
 	nvmem-cells = <&et0macaddr 0>;
+	nvmem-cell-names = "mac-address";
+};
+
+&gmac2 {
+	nvmem-cells = <&et0macaddr 5>;
 	nvmem-cell-names = "mac-address";
 };
 
@@ -144,10 +147,6 @@
 			label = "wan";
 			nvmem-cells = <&et0macaddr 5>;
 			nvmem-cell-names = "mac-address";
-		};
-
-		port@5 {
-			status = "disabled";
 		};
 
 		port@7 {

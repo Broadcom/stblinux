@@ -47,10 +47,13 @@
 	status = "okay";
 };
 
-&gmac2 {
-	status = "okay";
-
+&gmac0 {
 	nvmem-cells = <&et0macaddr 0>;
+	nvmem-cell-names = "mac-address";
+};
+
+&gmac2 {
+	nvmem-cells = <&et0macaddr 1>;
 	nvmem-cell-names = "mac-address";
 };
 
@@ -78,10 +81,6 @@
 		};
 
 		port@4 {
-			status = "disabled";
-		};
-
-		port@5 {
 			status = "disabled";
 		};
 

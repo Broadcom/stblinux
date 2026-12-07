@@ -58,8 +58,6 @@
 };
 
 &gmac2 {
-	status = "okay";
-
 	nvmem-cells = <&macaddr_board_config_66>;
 	nvmem-cell-names = "mac-address";
 };
@@ -124,10 +122,6 @@
 	ports {
 		port@0 {
 			label = "poe";
-		};
-
-		port@5 {
-			status = "disabled";
 		};
 
 		port@7 {

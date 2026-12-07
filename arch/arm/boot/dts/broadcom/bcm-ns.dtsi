@@ -335,8 +335,6 @@
 			reg = <0x24000 0x800>;
 			phy-mode = "internal";
 
-			status = "disabled";
-
 			fixed-link {
 				speed = <1000>;
 				full-duplex;
@@ -358,8 +356,6 @@
 		gmac2: ethernet@26000 {
 			reg = <0x26000 0x800>;
 			phy-mode = "internal";
-
-			status = "disabled";
 
 			fixed-link {
 				speed = <1000>;

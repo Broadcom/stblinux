@@ -65,10 +65,6 @@
 	status = "okay";
 };
 
-&gmac0 {
-	status = "okay";
-};
-
 &srab {
 	status = "okay";
 

@@ -51,15 +51,7 @@
 	};
 };
 
-&gmac0 {
-	status = "okay";
-};
-
 &gmac1 {
-	status = "okay";
-};
-
-&gmac2 {
 	status = "okay";
 };
 

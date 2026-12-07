@@ -226,8 +226,6 @@
 		};
 
 		port@5 {
-			status = "disabled";
-
 			fixed-link {
 				speed = <1000>;
 				full-duplex;
@@ -245,6 +243,7 @@
 	};
 };
 
-&gmac2 {
-	status = "okay";
+&gmac0 {
+	nvmem-cells = <&et2macaddr 1>;
+	nvmem-cell-names = "mac-address";
 };

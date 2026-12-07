@@ -56,8 +56,6 @@
 };
 
 &gmac2 {
-	status = "okay";
-
 	nvmem-cells = <&et0macaddr>;
 	nvmem-cell-names = "mac-address";
 };
@@ -72,10 +70,6 @@
 	ports {
 		port@0 {
 			label = "lan";
-		};
-
-		port@5 {
-			status = "disabled";
 		};
 
 		port@7 {
