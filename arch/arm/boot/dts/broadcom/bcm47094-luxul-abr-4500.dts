@@ -47,7 +47,6 @@
 				<&xhci_port1>;
 			linux,default-trigger = "usbport";
 		};
-
 	};
 
 	gpio-keys {
@@ -112,10 +111,6 @@
 
 		port@7 {
 			status = "disabled";
-		};
-
-		port@8 {
-			label = "cpu";
 		};
 	};
 };
