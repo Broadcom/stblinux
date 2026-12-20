@@ -64,6 +64,9 @@
 };
 
 &rp1_gpio {
+	pinctrl-0 = <&usb_vbus_default_state>;
+	pinctrl-names = "default";
+
 	fan_pwm_default_state: fan-pwm-default-state {
 		function = "pwm1";
 		pins = "gpio45";
@@ -129,8 +132,6 @@
 };
 
 &rp1_usb0 {
-	pinctrl-0 = <&usb_vbus_default_state>;
-	pinctrl-names = "default";
 	status = "okay";
 };
 
