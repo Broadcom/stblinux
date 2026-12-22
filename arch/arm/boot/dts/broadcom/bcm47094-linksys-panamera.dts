@@ -143,8 +143,6 @@
 
 			switch@0 {
 				compatible = "brcm,bcm53125";
-				#address-cells = <1>;
-				#size-cells = <0>;
 				reset-gpios = <&chipcommon 10 GPIO_ACTIVE_LOW>;
 				reg = <0>;
 				dsa,member = <1 0>;
